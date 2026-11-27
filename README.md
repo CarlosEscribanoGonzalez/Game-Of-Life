@@ -1,8 +1,11 @@
+## Project Information
+* **Creation date**: December 03, 2022
+* **Context:** Bachelor's Degree Project
+
 ## Overview
 Interactive implementation of John Conway's **Game of Life** in JavaScript, drawn on an HTML canvas. The world is a square grid of cells that live or die in each step according to the number of living neighbors they have.
 
 ## Features
-
 * Configurable world size, chosen when the page loads or at any time with the size button
 * Toroidal world: the edges wrap around, so cells on one side are neighbors of the cells on the opposite side
 * Click on any cell to bring it to life or kill it, before or during the simulation
@@ -13,19 +16,16 @@ Interactive implementation of John Conway's **Game of Life** in JavaScript, draw
   <img width="500" height="500" alt="gameOfLife" src="https://github.com/user-attachments/assets/7c8b0fe7-6243-4716-94ad-dce735c5f1cc" />
 </p>
 
-## Rules
-
+### Rules
 * A living cell with fewer than 2 or more than 3 living neighbors dies
 * A dead cell with exactly 3 living neighbors comes to life
 * Every other cell keeps its state
 
 ## Technologies
-
 * JavaScript
-* HTML5 Canvas
+* HTML5
 
-## Usage
-
-* Open `index.html` in a browser <!-- fill in: file name -->
+## Usage 
+* Open `index.html` in a browser
 * Enter the size of the world when prompted
-* Click on cells to create an initial pattern and press play
+* Click on cells to create an initial pattern and press `play`
