@@ -3,7 +3,7 @@
 * **Context:** Bachelor's Degree Project
 
 ## Overview
-Interactive implementation of John Conway's **Game of Life** in JavaScript, drawn on an HTML canvas. The world is a square grid of cells that live or die in each step according to the number of living neighbors they have.
+Interactive implementation of John Conway's *Game of Life* in JavaScript, drawn on an HTML canvas. The world is a square grid of cells that live or die in each step according to the number of living neighbors they have.
 
 ## Features
 * Configurable world size, chosen when the page loads or at any time with the size button
