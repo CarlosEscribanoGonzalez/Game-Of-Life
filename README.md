@@ -8,7 +8,7 @@ Interactive implementation of John Conway's **Game of Life** in JavaScript, draw
 ## Features
 * Configurable world size, chosen when the page loads or at any time with the size button
 * Toroidal world: the edges wrap around, so cells on one side are neighbors of the cells on the opposite side
-* Click on any cell to bring it to life or kill it, before or during the simulation
+* Clicking on any cell brings it to life or kills it, before or during the simulation
 * Play, stop and clear controls
 * Live information about the cell under the cursor: its position, its state, how many steps it has been in that state and the total steps of the simulation
 * Customizable cell appearance: living cells can be drawn with any image, loaded from a link that is validated before being applied
@@ -28,4 +28,4 @@ Interactive implementation of John Conway's **Game of Life** in JavaScript, draw
 ## Usage 
 * Open `index.html` in a browser
 * Enter the size of the world when prompted
-* Click on cells to create an initial pattern and press `play`
+* Click on cells to create an initial pattern and press **Play**
