@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: December 03, 2022
-* **Context:** Bachelor's Degree Project
+* **Context**: Bachelor's Degree Project
 
 ## Overview
 Interactive implementation of John Conway's *Game of Life* in JavaScript, drawn on an HTML canvas. The world is a square grid of cells that live or die in each step according to the number of living neighbors they have.
